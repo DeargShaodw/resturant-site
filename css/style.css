@@ -450,3 +450,100 @@ nav a {
 /* =============================
    END CONTACT PAGE
    ============================= */
+
+   /* =============================
+   MENU PAGE
+   ============================= */
+
+#menu-hero {
+    padding: 6rem 2rem;
+    text-align: center;
+    background-color: var(--color-primary);
+}
+
+#menu-hero h1 {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    color: #ffffff;
+    margin-bottom: 1rem;
+}
+
+#menu-hero p {
+    font-size: 1.2rem;
+    color: #ffffffcc;
+}
+
+#menu {
+    padding: 4rem 2rem;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+#menu-loading,
+#menu-error {
+    text-align: center;
+    padding: 2rem;
+    color: var(--color-text-muted);
+}
+
+.menu-category {
+    margin-bottom: 3rem;
+}
+
+.menu-category h2 {
+    font-family: var(--font-heading);
+    color: var(--color-primary);
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--color-accent);
+}
+
+.menu-item {
+    display: flex;
+    gap: 1.5rem;
+    align-items: flex-start;
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--color-surface);
+}
+
+.menu-item img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    flex-shrink: 0;
+    border-radius: 4px;
+}
+
+.menu-item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 0.5rem;
+}
+
+.menu-item-header h3 {
+    color: var(--color-primary);
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.menu-item-price {
+    color: var(--color-accent);
+    font-weight: 700;
+    white-space: nowrap;
+    margin-left: 1rem;
+}
+
+.menu-item p {
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.menu-item-content {
+    flex: 1;
+}
+
+/* =============================
+   END MENU PAGE
+   ============================= */
